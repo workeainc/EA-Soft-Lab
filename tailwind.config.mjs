@@ -4,44 +4,71 @@ export default {
   theme: {
     extend: {
       colors: {
+        border: 'hsl(var(--border) / <alpha-value>)',
+        input: 'hsl(var(--input) / <alpha-value>)',
+        ring: 'hsl(var(--ring) / <alpha-value>)',
+        background: 'hsl(var(--background) / <alpha-value>)',
+        foreground: 'hsl(var(--foreground) / <alpha-value>)',
         primary: {
-          50: '#f0f4ff',
-          100: '#e0e7ff',
-          200: '#c7d2fe',
-          300: '#a5b4fc',
-          400: '#818cf8',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#4338ca',
-          800: '#3730a3',
-          900: '#312e81',
-          950: '#1e1b4b',
+          DEFAULT: 'hsl(var(--primary) / <alpha-value>)',
+          foreground: 'hsl(var(--primary-foreground) / <alpha-value>)',
+          50: '#f0f6ff',
+          100: '#dfedff',
+          200: '#c4dcff',
+          300: '#99c4ff',
+          400: '#65a5fa',
+          500: '#2f83e8',
+          600: '#1268cf',
+          700: '#0b52ad',
+          800: '#0b438c',
+          900: '#0c3974',
+          950: '#08254e',
         },
         secondary: {
-          50: '#f8fafc',
-          100: '#f1f5f9',
-          200: '#e2e8f0',
-          300: '#cbd5e1',
-          400: '#94a3b8',
-          500: '#64748b',
-          600: '#475569',
-          700: '#334155',
-          800: '#1e293b',
-          900: '#0f172a',
-          950: '#020617',
+          DEFAULT: 'hsl(var(--secondary) / <alpha-value>)',
+          foreground: 'hsl(var(--secondary-foreground) / <alpha-value>)',
+          50: '#f7f9fc',
+          100: '#edf2f8',
+          200: '#dce6f1',
+          300: '#bfd0e2',
+          400: '#94abc5',
+          500: '#6c87a8',
+          600: '#526d8e',
+          700: '#3e5878',
+          800: '#2a4261',
+          900: '#1a3150',
+          950: '#0d1d35',
         },
         accent: {
-          50: '#fdf4ff',
-          100: '#fae8ff',
-          200: '#f5d0fe',
-          300: '#f0abfc',
-          400: '#e879f9',
-          500: '#d946ef',
-          600: '#c026d3',
-          700: '#a21caf',
-          800: '#86198f',
-          900: '#701a75',
-          950: '#4a044e',
+          DEFAULT: 'hsl(var(--accent) / <alpha-value>)',
+          foreground: 'hsl(var(--accent-foreground) / <alpha-value>)',
+          50: '#fff8eb',
+          100: '#ffefcc',
+          200: '#ffdb99',
+          300: '#ffc45c',
+          400: '#ffaa24',
+          500: '#f89408',
+          600: '#dc7100',
+          700: '#b75000',
+          800: '#943d00',
+          900: '#783300',
+          950: '#451a00',
+        },
+        muted: {
+          DEFAULT: 'hsl(var(--muted) / <alpha-value>)',
+          foreground: 'hsl(var(--muted-foreground) / <alpha-value>)',
+        },
+        card: {
+          DEFAULT: 'hsl(var(--card) / <alpha-value>)',
+          foreground: 'hsl(var(--card-foreground) / <alpha-value>)',
+        },
+        popover: {
+          DEFAULT: 'hsl(var(--popover) / <alpha-value>)',
+          foreground: 'hsl(var(--popover-foreground) / <alpha-value>)',
+        },
+        destructive: {
+          DEFAULT: 'hsl(var(--destructive) / <alpha-value>)',
+          foreground: 'hsl(var(--destructive-foreground) / <alpha-value>)',
         },
         success: {
           50: '#f0fdf4',
@@ -82,20 +109,25 @@ export default {
           900: '#7f1d1d',
           950: '#450a0a',
         },
-        // Zenith-specific gradients
+        // Brand colors and gradients
         zenith: {
-          primary: '#6366f1',
-          secondary: '#4f46e5',
-          accent: '#d946ef',
-          dark: '#1e1b4b',
-          light: '#f0f4ff',
-          gradient: 'linear-gradient(135deg, #6366f1 0%, #d946ef 100%)',
-          gradientDark: 'linear-gradient(135deg, #3730a3 0%, #a21caf 100%)',
+          primary: '#1268cf',
+          secondary: '#0b438c',
+          accent: '#f89408',
+          dark: '#08254e',
+          light: '#f0f6ff',
+          gradient: 'linear-gradient(135deg, #0b438c 0%, #1268cf 65%, #f89408 100%)',
+          gradientDark: 'linear-gradient(135deg, #08254e 0%, #0b438c 72%, #b75000 100%)',
         }
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Manrope', 'Inter', 'system-ui', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
+      },
+      borderRadius: {
+        lg: 'var(--radius)',
+        md: 'calc(var(--radius) - 2px)',
+        sm: 'calc(var(--radius) - 4px)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',
@@ -151,11 +183,11 @@ export default {
           '100%': { transform: 'translateX(-33.333%)' },
         },
         fadeInUp: {
-          '0%': { 
+          '0%': {
             opacity: '0',
             transform: 'translateY(20px)'
           },
-          '100%': { 
+          '100%': {
             opacity: '1',
             transform: 'translateY(0)'
           },
@@ -164,8 +196,8 @@ export default {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-        'zenith-gradient': 'linear-gradient(135deg, #6366f1 0%, #d946ef 100%)',
-        'zenith-gradient-dark': 'linear-gradient(135deg, #3730a3 0%, #a21caf 100%)',
+        'zenith-gradient': 'linear-gradient(135deg, #0b438c 0%, #1268cf 65%, #f89408 100%)',
+        'zenith-gradient-dark': 'linear-gradient(135deg, #08254e 0%, #0b438c 72%, #b75000 100%)',
       },
       animationDelay: {
         '100': '100ms',
@@ -181,4 +213,4 @@ export default {
     },
   },
   plugins: [],
-} 
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'easoftlab-v1';
+const CACHE_NAME = 'easoftlab-v2';
 const urlsToCache = [
   '/',
   '/about',
@@ -8,8 +8,9 @@ const urlsToCache = [
   '/contact',
   '/css/styles.css',
   '/js/main.js',
-  '/images/logo.png',
-  '/favicon.svg'
+  '/images/ea-soft-lab-logo.png',
+  '/icon-192.png',
+  '/favicon-32x32.png'
 ];
 
 // Install event - cache resources
@@ -81,7 +82,7 @@ async function doBackgroundSync() {
 self.addEventListener('push', (event) => {
   const options = {
     body: event.data ? event.data.text() : 'New update available!',
-    icon: '/images/logo.png',
+    icon: '/icon-192.png',
     badge: '/images/badge.png',
     vibrate: [100, 50, 100],
     data: {
@@ -127,4 +128,4 @@ async function getOfflineData() {
 async function submitFormData(data) {
   // Implementation for submitting form data
   console.log('Submitting offline form data:', data);
-} 
+}

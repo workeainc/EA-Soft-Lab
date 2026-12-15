@@ -1,9 +1,9 @@
 <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
   <!-- Background -->
-  <rect width="64" height="64" rx="12" fill="#2563eb" opacity="0.1"/>
+  <rect width="64" height="64" rx="12" fill="#1268cf" opacity="0.1"/>
   
   <!-- Browser window -->
-  <rect x="8" y="8" width="48" height="48" rx="4" fill="white" stroke="#2563eb" stroke-width="2"/>
+  <rect x="8" y="8" width="48" height="48" rx="4" fill="white" stroke="#1268cf" stroke-width="2"/>
   
   <!-- Browser header -->
   <rect x="8" y="8" width="48" height="12" rx="4" fill="#f3f4f6"/>
