@@ -1,0 +1,32 @@
+---
+import PhotoFeature from './PhotoFeature.astro';
+
+export interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  leadTitle: string;
+  lead: string;
+  sections: Array<{ eyebrow: string; title: string; body: string; points?: string[] }>;
+  closingTitle: string;
+  closing: string;
+  ctaLabel?: string;
+  image?: string;
+  imageAlt?: string;
+  imageCredit?: string;
+  imageCreditUrl?: string;
+  imageCaption?: string;
+}
+
+const { eyebrow, title, description, leadTitle, lead, sections, closingTitle, closing, ctaLabel = 'Talk with our team', image, imageAlt, imageCredit, imageCreditUrl, imageCaption } = Astro.props;
+---
+
+<main class="narrative-page">
+  <section class="narrative-hero"><p class="eyebrow">{eyebrow}</p><h1>{title}</h1><p>{description}</p></section>
+  {image && imageCredit && <PhotoFeature src={image} alt={imageAlt || ''} credit={imageCredit} creditUrl={imageCreditUrl || 'https://unsplash.com/'} caption={imageCaption} />}
+  <section class="narrative-lead"><span class="note-index">EA SOFT LAB / OUR APPROACH</span><h2>{leadTitle}</h2><p>{lead}</p></section>
+  <section class="narrative-sections">
+    {sections.map((section, index) => <article><span class="narrative-index">0{index + 1}</span><div><p class="eyebrow">{section.eyebrow}</p><h2>{section.title}</h2><p>{section.body}</p>{section.points?.length && <ul>{section.points.map((point) => <li>{point}</li>)}</ul>}</div></article>)}
+  </section>
+  <section class="page-cta"><div><p class="eyebrow">The work starts with listening</p><h2>{closingTitle}</h2><p>{closing}</p></div><a class="button button-light" href="/contact">{ctaLabel} <span>↗</span></a></section>
+</main>

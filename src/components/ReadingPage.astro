@@ -1,0 +1,26 @@
+---
+import PhotoFeature from './PhotoFeature.astro';
+
+export interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  intro: string;
+  sections: Array<{ title: string; body: string; points?: string[] }>;
+  closingTitle: string;
+  closing: string;
+  image?: string;
+  imageAlt?: string;
+  imageCredit?: string;
+  imageCreditUrl?: string;
+}
+
+const { eyebrow, title, description, intro, sections, closingTitle, closing, image, imageAlt, imageCredit, imageCreditUrl } = Astro.props;
+---
+
+<main class="reading-page">
+  <header class="reading-hero"><a class="text-link" href="/blog">← Journal</a><p class="eyebrow">{eyebrow}</p><h1>{title}</h1><p>{description}</p></header>
+  {image && imageCredit && <PhotoFeature src={image} alt={imageAlt || ''} credit={imageCredit} creditUrl={imageCreditUrl || 'https://unsplash.com/'} caption="A closer look at the work" />}
+  <div class="reading-layout"><aside><span>IN THIS GUIDE</span><nav aria-label="Contents">{sections.map((section, index) => <a href={`#section-${index + 1}`}>{section.title}</a>)}</nav></aside><article class="reading-article"><p class="reading-intro">{intro}</p>{sections.map((section, index) => <section id={`section-${index + 1}`}><span class="reading-section-number">0{index + 1}</span><h2>{section.title}</h2><p>{section.body}</p>{section.points?.length && <ul>{section.points.map((point) => <li>{point}</li>)}</ul>}</section>)}</article></div>
+  <section class="reading-cta"><div><p class="eyebrow">Keep the conversation going</p><h2>{closingTitle}</h2><p>{closing}</p></div><a class="button button-dark" href="/contact">Talk to EA Soft Lab <span>↗</span></a></section>
+</main>

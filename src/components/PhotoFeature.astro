@@ -1,0 +1,20 @@
+---
+export interface Props {
+  src: string;
+  alt: string;
+  credit: string;
+  creditUrl: string;
+  caption?: string;
+  loading?: 'eager' | 'lazy';
+}
+
+const { src, alt, credit, creditUrl, caption, loading = 'lazy' } = Astro.props;
+---
+
+<figure class="photo-feature">
+  <img src={src} alt={alt} loading={loading} decoding="async" />
+  <figcaption>
+    {caption && <span>{caption}</span>}
+    <small>Photo by <a href={creditUrl}>{credit}</a> on <a href="https://unsplash.com/?utm_source=easoftlab&utm_medium=referral">Unsplash</a></small>
+  </figcaption>
+</figure>
