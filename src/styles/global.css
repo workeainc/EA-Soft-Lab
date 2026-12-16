@@ -210,6 +210,7 @@ body [style*="background-color: hsl(230, 30%, 5%)"] [class*="bg-white/5"] { bord
 
 /* Product and service interface previews */
 .interface-concept, .dashboard-references { width: min(var(--content), calc(100% - 2 * var(--gutter))); margin: 0 auto 76px; }
+.interface-preview-image { display: block; width: 100%; height: auto; aspect-ratio: 1440 / 820; object-fit: cover; border: 1px solid #cbd9eb; border-radius: 16px; background: #eef4fb; box-shadow: 0 22px 54px rgb(22 29 42 / 12%); }
 .interface-window { overflow: hidden; border: 1px solid #cbd9eb; border-radius: 18px; background: #f3f7fc; box-shadow: 0 25px 64px rgb(18 49 89 / 14%); }
 .interface-topbar { display: flex; height: 48px; align-items: center; gap: 15px; padding: 0 17px; background: #fff; color: #26354b; font-size: 11px; font-weight: 800; letter-spacing: .08em; }
 .interface-window-dots { display: flex; gap: 5px; }.interface-window-dots i { width: 8px; height: 8px; border-radius: 50%; background: #ffad40; }.interface-window-dots i:nth-child(2) { background: #397bd1; }.interface-window-dots i:nth-child(3) { background: #9db8da; }.interface-topbar b { color: #e98017; }
