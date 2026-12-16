@@ -1,5 +1,7 @@
 ---
 import PhotoFeature from './PhotoFeature.astro';
+import InterfaceConcept from './InterfaceConcept.astro';
+import DashboardReferences from './DashboardReferences.astro';
 
 export interface Props {
   eyebrow: string;
@@ -21,9 +23,11 @@ export interface Props {
   imageAlt?: string;
   imageCredit?: string;
   imageCreditUrl?: string;
+  interfacePreview?: { kind: 'assistant' | 'commerce' | 'workflow' | 'workspace' | 'crm' | 'cloud'; heading: string; eyebrow?: string };
+  showDashboardReferences?: boolean;
 }
 
-const { eyebrow, title, description, focus, sectionEyebrow, sectionTitle, sectionBody, challenges, outcomesTitle, outcomes, process, relatedHref, relatedLabel, ctaTitle, ctaDescription, image, imageAlt, imageCredit, imageCreditUrl } = Astro.props;
+const { eyebrow, title, description, focus, sectionEyebrow, sectionTitle, sectionBody, challenges, outcomesTitle, outcomes, process, relatedHref, relatedLabel, ctaTitle, ctaDescription, image, imageAlt, imageCredit, imageCreditUrl, interfacePreview, showDashboardReferences = false } = Astro.props;
 ---
 
 <main class="detail-page">
@@ -41,6 +45,10 @@ const { eyebrow, title, description, focus, sectionEyebrow, sectionTitle, sectio
   </section>
 
   {image && imageCredit && <PhotoFeature src={image} alt={imageAlt || ''} credit={imageCredit} creditUrl={imageCreditUrl || 'https://unsplash.com/'} caption={sectionTitle} />}
+
+  {interfacePreview && <InterfaceConcept {...interfacePreview} />}
+
+  {showDashboardReferences && <DashboardReferences />}
 
   <section class="detail-problem">
     <div class="detail-problem-heading"><p class="eyebrow">{sectionEyebrow}</p><h2>{sectionTitle}</h2></div>

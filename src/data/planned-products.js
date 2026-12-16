@@ -28,6 +28,7 @@ export const plannedProducts = {
     ],
     relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI services',
     ctaTitle: 'Interested in shaping the commerce assistant?', ctaDescription: 'Tell us about your store, customer questions, and current support workflow.',
+    interfacePreview: { kind: 'commerce', heading: 'AI commerce assistant' },
     ...productImage('photo-1556742049-0cfed4f6a45d', 'A shopper paying at a retail checkout.'),
   },
   'ai-business-assistant': {
@@ -52,6 +53,7 @@ export const plannedProducts = {
     ],
     relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI services',
     ctaTitle: 'Could your team use a better way to find answers?', ctaDescription: 'Discuss your knowledge sources, employee questions, and access requirements with us.',
+    interfacePreview: { kind: 'assistant', heading: 'AI business assistant' },
     ...productImage('photo-1521737711867-e3b97375f902', 'Colleagues collaborating around a shared project.'),
   },
   'smart-workflow-automation': {
@@ -76,6 +78,7 @@ export const plannedProducts = {
     ],
     relatedHref: '/services/business-automation', relatedLabel: 'Explore automation services',
     ctaTitle: 'Want to share a workflow this product should address?', ctaDescription: 'Show us the handoffs, approvals, and reminders your team is coordinating today.',
+    interfacePreview: { kind: 'workflow', heading: 'Smart workflow automation' },
     ...productImage('photo-1556761175-b413da4baf72', 'Colleagues reviewing a business workflow together.'),
   },
 };

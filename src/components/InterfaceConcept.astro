@@ -1,0 +1,42 @@
+---
+export interface Props {
+  kind: 'assistant' | 'commerce' | 'workflow' | 'workspace' | 'crm' | 'cloud';
+  heading: string;
+  eyebrow?: string;
+}
+
+const { kind, heading, eyebrow = 'PRODUCT INTERFACE CONCEPT' } = Astro.props;
+const nav = {
+  assistant: ['Ask EA', 'Knowledge sources', 'Recent answers'],
+  commerce: ['Overview', 'Products', 'Customer questions'],
+  workflow: ['My work', 'Approvals', 'Automations'],
+  workspace: ['Overview', 'Projects', 'Product roadmap'],
+  crm: ['Pipeline', 'Customers', 'Reports'],
+  cloud: ['System health', 'Deployments', 'Backups'],
+}[kind];
+---
+
+<section class="interface-concept" aria-label={`${heading} interface concept`}>
+  <div class="interface-window">
+    <div class="interface-topbar"><span class="interface-window-dots"><i></i><i></i><i></i></span><span>EA SOFT LAB <b>/</b> {heading}</span><span class="interface-topbar-tag">CONCEPT VIEW</span></div>
+    <div class="interface-body">
+      <aside class="interface-sidebar"><div class="interface-mark">EA<span>·</span></div>{nav.map((item, index) => <div class:list={['interface-nav-item', { active: index === 0 }]}><i>{['◫', '◇', '⌘'][index]}</i>{item}</div>)}<div class="interface-sidebar-foot">BUILD · INNOVATE · GROW</div></aside>
+      <div class="interface-content">
+        <div class="interface-heading"><div><p class="eyebrow">{eyebrow}</p><h3>{heading}</h3></div><button type="button" tabindex="-1">Preview</button></div>
+
+        {kind === 'assistant' && <div class="interface-assistant-layout"><div class="interface-chat-card"><span class="interface-small-label">TEAM KNOWLEDGE ASSISTANT</span><div class="interface-chat-user">Where can I find the latest onboarding steps?</div><div class="interface-chat-answer"><b>Here’s the current onboarding guide.</b><p>Start with account setup, then follow the role-specific checklist for the new team member.</p><span class="interface-source-chip">SOURCE · People operations handbook</span><span class="interface-source-chip">SOURCE · Updated onboarding checklist</span></div><div class="interface-chat-input">Ask about your company knowledge <span>↑</span></div></div><div class="interface-side-card"><b>Answer controls</b><p>Approved sources</p><strong>People operations · Internal guides</strong><p>Human handoff</p><strong>Available when context is missing</strong></div></div>}
+
+        {kind === 'commerce' && <div class="interface-commerce-layout"><div class="interface-chat-card"><span class="interface-small-label">SHOPPER CONVERSATION</span><div class="interface-chat-user">I need a lightweight bag for commuting.</div><div class="interface-chat-answer"><b>Here are a few options that fit.</b><p>Recommendations use the store’s product details and availability.</p></div><div class="interface-chat-input">Ask a product question <span>↑</span></div></div><div class="interface-product-list"><article><div class="interface-product-thumb product-thumb-one"></div><div><b>Everyday commuter</b><small>Product match · In stock</small></div></article><article><div class="interface-product-thumb product-thumb-two"></div><div><b>Compact travel pack</b><small>Product match · View details</small></div></article><p class="interface-preview-note">Product examples shown as layout placeholders.</p></div></div>}
+
+        {kind === 'workflow' && <div class="interface-kanban"><article><header><span>New requests</span><b>02</b></header><div class="interface-task"><small>INTAKE · #1048</small><b>Review supplier request</b><p>Assigned to Operations</p></div><div class="interface-task"><small>CRM UPDATE · #1049</small><b>Confirm lead details</b><p>Next step · Verify contact</p></div></article><article><header><span>In review</span><b>01</b></header><div class="interface-task task-highlight"><small>APPROVAL · #1037</small><b>Approve purchase request</b><p>Waiting for team lead</p><span class="interface-approval-pill">Human approval</span></div></article><article><header><span>Completed</span><b>01</b></header><div class="interface-task task-done"><small>NOTIFICATION · #1032</small><b>Send customer update</b><p>Completed · Activity logged</p></div></article></div>}
+
+        {kind === 'workspace' && <div class="interface-workspace-layout"><div class="interface-workspace-main"><div class="interface-welcome"><span>PRODUCT WORKSPACE</span><b>Shape the next useful release.</b><p>Keep goals, user journeys, and delivery decisions in one shared view.</p></div><div class="interface-roadmap"><div><small>NOW</small><b>Customer onboarding flow</b><span class="roadmap-bar blue-bar"></span></div><div><small>NEXT</small><b>Account roles and access</b><span class="roadmap-bar orange-bar"></span></div><div><small>EXPLORE</small><b>Reporting needs</b><span class="roadmap-bar pale-bar"></span></div></div></div><div class="interface-side-card"><b>Project notes</b><p>Primary user</p><strong>Operations team</strong><p>Release goal</p><strong>Complete one request from start to finish</strong></div></div>}
+
+        {kind === 'crm' && <div class="interface-crm-layout"><div class="interface-crm-summary"><article><small>OPEN OPPORTUNITIES</small><b>Current pipeline</b><span>Organized by next action</span></article><article><small>FOLLOW-UP QUEUE</small><b>Team-owned tasks</b><span>Due dates and handoffs visible</span></article><article><small>RECORD QUALITY</small><b>Connected customer data</b><span>Sources and owners identified</span></article></div><div class="interface-table"><header><span>ACCOUNT</span><span>STAGE</span><span>OWNER</span><span>NEXT STEP</span></header><div><b>Northstar Studio</b><span>Discovery</span><span>Sales team</span><span>Schedule review</span></div><div><b>Fieldwork Supply</b><span>Proposal</span><span>Account lead</span><span>Confirm scope</span></div><div><b>Brightpath Learning</b><span>Follow-up</span><span>Client team</span><span>Share onboarding</span></div></div></div>}
+
+        {kind === 'cloud' && <div class="interface-cloud-layout"><div class="interface-cloud-summary"><article><span class="cloud-check">✓</span><div><b>Application</b><small>Health checks responding</small></div><strong>Operational</strong></article><article><span class="cloud-check">✓</span><div><b>Database</b><small>Backups configured</small></div><strong>Operational</strong></article><article><span class="cloud-review">↻</span><div><b>Recovery plan</b><small>Review restore procedure</small></div><strong>Review due</strong></article></div><div class="interface-deploy-card"><small>RELEASE HISTORY</small><b>Deployment workflow</b><div><span>Build</span><i></i><span>Review</span><i></i><span>Release</span></div><p>Environment ownership and recovery steps documented for the team.</p></div></div>}
+      </div>
+    </div>
+  </div>
+  <p class="interface-caption"><span>{eyebrow}</span>Illustrative interface only · No live product data or performance claims.</p>
+</section>

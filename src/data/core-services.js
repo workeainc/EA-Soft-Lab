@@ -28,6 +28,7 @@ export const coreServices = {
     ],
     relatedHref: '/services/business-automation', relatedLabel: 'Explore business automation',
     ctaTitle: 'Have a repetitive task that may suit AI?', ctaDescription: 'We can help assess the use case, the data it needs, and a sensible first pilot.',
+    interfacePreview: { kind: 'assistant', heading: 'Company knowledge assistant' },
     ...photo('photo-1581091226825-a6a2a5aee158', 'A person working hands-on with technology at a desk.'),
   },
   'business-automation': {
@@ -52,6 +53,7 @@ export const coreServices = {
     ],
     relatedHref: '/services/enterprise-solutions', relatedLabel: 'Explore enterprise systems',
     ctaTitle: 'Which handoff keeps slowing your team down?', ctaDescription: 'Bring us a process that spans people, inboxes, spreadsheets, or disconnected tools.',
+    interfacePreview: { kind: 'workflow', heading: 'Workflow automation' },
     ...photo('photo-1556761175-b413da4baf72', 'Colleagues reviewing a business workflow together.'),
   },
   'software-development': {
@@ -76,6 +78,7 @@ export const coreServices = {
     ],
     relatedHref: '/services/enterprise-solutions', relatedLabel: 'Explore connected systems',
     ctaTitle: 'Have a product idea or a system that needs a better fit?', ctaDescription: 'We can help shape the scope and work out a practical route from concept to release.',
+    interfacePreview: { kind: 'workspace', heading: 'Product workspace' },
     ...photo('photo-1516321318423-f06f85e504b3', 'A person using a laptop to work through a digital product.'),
   },
   'enterprise-solutions': {
@@ -100,6 +103,7 @@ export const coreServices = {
     ],
     relatedHref: '/services/business-automation', relatedLabel: 'Explore workflow automation',
     ctaTitle: 'Where does your business information get stuck?', ctaDescription: 'We’ll help map the system or handoff that is creating extra work.',
+    interfacePreview: { kind: 'crm', heading: 'Connected business systems' },
     ...photo('photo-1581092160562-40aa08e78837', 'An engineer collaborating on a technical system.'),
   },
   'search-ai-visibility': {
@@ -124,6 +128,7 @@ export const coreServices = {
     ],
     relatedHref: '/blog/seo', relatedLabel: 'Read search and discoverability notes',
     ctaTitle: 'Want a clearer picture of your search visibility?', ctaDescription: 'Start with your site, your audience, and the questions customers need answered.',
+    interfacePreview: { kind: 'workspace', heading: 'Search visibility workspace' },
     ...photo('photo-1553877522-43269d4ea984', 'A team reviewing website content and business information.'),
   },
   'infrastructure-support': {
@@ -148,6 +153,7 @@ export const coreServices = {
     ],
     relatedHref: '/services/software-development', relatedLabel: 'Explore software development',
     ctaTitle: 'Need a clearer plan for operating your software?', ctaDescription: 'Tell us about your hosting, release process, support needs, and the systems your team relies on.',
+    interfacePreview: { kind: 'cloud', heading: 'System health and release operations' },
     ...photo('photo-1581092160562-40aa08e78837', 'An engineer collaborating on a technical system.'),
   },
 };

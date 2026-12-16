@@ -1,0 +1,12 @@
+---
+const references = [
+  { src: '/images/references/geo-citations-dashboard-reference.webp', alt: 'Dark generative engine citation dashboard concept showing a radar chart and citation cards for multiple AI services.', caption: 'Citation tracking dashboard reference' },
+  { src: '/images/references/ai-visibility-dashboard-reference.webp', alt: 'AI visibility report reference showing summary cards, trend lines, and a prompt tracking table.', caption: 'AI visibility report reference' },
+];
+---
+
+<section class="dashboard-references" aria-labelledby="dashboard-reference-title">
+  <header><p class="eyebrow">REPORTING EXPERIENCE / VISUAL REFERENCES</p><h2 id="dashboard-reference-title">Make visibility easier to inspect.</h2><p>These user-shared screenshots illustrate the kinds of citation and AI visibility reporting interfaces businesses may want to review.</p></header>
+  <div class="dashboard-reference-grid">{references.map((item) => <figure><img src={item.src} alt={item.alt} loading="lazy" decoding="async" /><figcaption>{item.caption} <span>Reference only</span></figcaption></figure>)}</div>
+  <p class="dashboard-reference-note">The screenshots are visual references, not EA Soft Lab software or results. The dates, brands, percentages, rankings, and other sample values shown are not verified Soft Lab data or performance claims.</p>
+</section>
