@@ -3,18 +3,18 @@ import Layout from '../layouts/Layout.astro';
 import PhotoFeature from '../components/PhotoFeature.astro';
 
 const prompts = [
-  'What are you trying to make easier?',
-  'Who is affected by the current experience or process?',
-  'What have you tried so far?',
-  'Is there a date or constraint we should understand?',
+  'What business task, customer journey, or decision should work better?',
+  'Where do repetitive steps, delays, or disconnected information show up?',
+  'Which tools, channels, or data sources are involved today?',
+  'Are you exploring AI, automation, custom software, or search visibility?',
 ];
 ---
 
 <Layout title="Start a Project Conversation | EA Soft Lab" description="Tell EA Soft Lab what you are building or what needs to work better. Start with a direct conversation about the problem and a practical next step.">
   <main class="contact-page">
-    <section class="contact-hero"><div><p class="eyebrow">CONTACT / START WITH THE PROBLEM</p><h1>What are you hoping to make possible?</h1><p>Skip the perfect brief. A few honest details about the work, the people, and the friction are enough to begin.</p><a class="button button-dark" href="mailto:contact@easoftlab.com?subject=Let%E2%80%99s%20talk%20about%20a%20project">Email EA Soft Lab <span>↗</span></a></div><aside><span class="note-index">DIRECT CONTACT</span><a href="mailto:contact@easoftlab.com">contact@easoftlab.com</a><p>Share as much or as little context as you have. We’ll take it from there.</p></aside></section>
-    <PhotoFeature src="https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=85" alt="A small team reviewing work around a laptop." credit="Cherrydeck" creditUrl="https://unsplash.com/@cherrydeck?utm_source=easoftlab&utm_medium=referral" caption="A useful first conversation starts with a shared view of the problem." />
-    <section class="contact-body"><div><p class="eyebrow">A helpful first note</p><h2>You do not need all the answers yet.</h2><p>Start with the detail that is clearest. We can work through scope, technology, and timing together once we understand the problem.</p></div><ol>{prompts.map((prompt, index) => <li><span>0{index + 1}</span>{prompt}</li>)}</ol></section>
+    <section class="contact-hero"><div><p class="eyebrow">CONTACT / START WITH THE PROBLEM</p><h1>What would you like to work better?</h1><p>Whether it is a repetitive process, a customer experience, a disconnected system, or an idea for AI, a few details are enough to start.</p><a class="button button-dark" href="mailto:contact@easoftlab.com?subject=Let%E2%80%99s%20talk%20about%20AI%2C%20automation%20or%20software">Talk with EA Soft Lab <span>↗</span></a></div><aside><span class="note-index">DIRECT CONTACT</span><a href="mailto:contact@easoftlab.com">contact@easoftlab.com</a><p>Share as much or as little context as you have. We’ll take it from there.</p></aside></section>
+    <PhotoFeature src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1800&q=85" alt="Colleagues reviewing a business workflow together." credit="Unsplash" creditUrl="https://unsplash.com/" caption="A useful first conversation starts with a shared view of the work." />
+    <section class="contact-body"><div><p class="eyebrow">A helpful first note</p><h2>You do not need all the answers yet.</h2><p>Start with the detail that is clearest. We can work through workflow, systems, data, scope, and timing together once we understand the business need.</p></div><ol>{prompts.map((prompt, index) => <li><span>0{index + 1}</span>{prompt}</li>)}</ol></section>
     <section class="contact-next"><p class="eyebrow">What happens next</p><div><article><span>01</span><h3>We read the context.</h3><p>We look for the people, process, and outcome behind the request.</p></article><article><span>02</span><h3>We ask what is missing.</h3><p>A short conversation helps clarify constraints and what matters most.</p></article><article><span>03</span><h3>We suggest a practical step.</h3><p>You leave with a clearer direction, whether or not we are the right fit.</p></article></div></section>
   </main>
 </Layout>

@@ -7,7 +7,7 @@ export interface Props {
   description: string;
   sectionTitle: string;
   sectionDescription: string;
-  items: Array<{ title: string; description: string; href: string; label?: string; points?: string[] }>;
+  items: Array<{ title: string; description: string; href: string; label?: string; points?: string[]; image?: string; imageAlt?: string }>;
   perspectiveTitle: string;
   perspective: string;
   steps: Array<{ title: string; description: string }>;
@@ -52,6 +52,7 @@ const { title, eyebrow, description, sectionTitle, sectionDescription, items, pe
     <div class="category-grid">
       {items.map((item, index) => (
         <a class="category-card" href={item.href}>
+          {item.image && <><img class="category-card-photo" src={item.image} alt={item.imageAlt || ''} loading="lazy" decoding="async" /><small class="category-photo-credit">Photo via Unsplash</small></>}
           <span class="category-card-index">0{index + 1} <span>{item.label || 'Explore'}</span></span>
           <h3>{item.title}<span aria-hidden="true">↗</span></h3>
           <p>{item.description}</p>

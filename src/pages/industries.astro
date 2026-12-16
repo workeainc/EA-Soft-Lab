@@ -2,16 +2,17 @@
 import Layout from '../layouts/Layout.astro';
 import CategoryPage from '../components/CategoryPage.astro';
 const page = {
-  title: 'Technology for the realities of your industry.', eyebrow: 'INDUSTRIES / CONTEXT MATTERS',
-  description: 'Useful software has to fit the people, rules, and operating conditions around it. Explore how we think about building for different kinds of work.',
-  sectionTitle: 'Industries we work around', sectionDescription: 'We begin with your actual environment—not a generic feature list.',
+  title: 'Technology shaped around how your industry works.', eyebrow: 'INDUSTRIES / CONTEXT MATTERS',
+  description: 'AI, automation, and business software only help when they fit the people, systems, and constraints around the work. Explore practical opportunities across the industries we support.',
+  sectionTitle: 'Industries we support', sectionDescription: 'Each engagement starts with the people, systems, and operating conditions in your environment—not a generic feature list.',
   items: [
-    { title: 'Commerce & retail', description: 'Connect discovery, checkout, inventory, fulfillment, and support.', href: '/industries/ecommerce', label: 'CUSTOMER JOURNEYS' },
-    { title: 'Education', description: 'Make learning and administration clearer for students and educators.', href: '/industries/education', label: 'LEARNING' },
-    { title: 'Healthcare', description: 'Support dependable workflows in sensitive, busy care environments.', href: '/industries/healthcare', label: 'CARE' },
-    { title: 'Logistics', description: 'Give teams a better view of status, handoffs, and exceptions.', href: '/industries/logistics', label: 'OPERATIONS' },
-    { title: 'Real estate', description: 'Make property discovery, inquiries, and operations easier to follow.', href: '/industries/real-estate', label: 'PROPERTY' },
-    { title: 'Media & entertainment', description: 'Bring content, publishing workflows, and audience discovery together.', href: '/industries/media-entertainment', label: 'CONTENT' },
+    { title: 'E-commerce & retail', description: 'Connect product discovery, AI-assisted support, orders, inventory, fulfillment, and follow-up.', href: '/industries/ecommerce', label: 'COMMERCE', image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80', imageAlt: 'A customer completing a card payment at checkout.' },
+    { title: 'Education', description: 'Support student services, admissions, learning workflows, and administrative coordination.', href: '/industries/education', label: 'LEARNING', image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80', imageAlt: 'Students learning together in a classroom.' },
+    { title: 'Healthcare', description: 'Improve appointment, intake, communication, and administrative workflows with care for privacy.', href: '/industries/healthcare', label: 'CARE', image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80', imageAlt: 'Healthcare professionals discussing a care workflow.' },
+    { title: 'Logistics', description: 'Connect shipment, inventory, field tasks, and exception handling across operations.', href: '/industries/logistics', label: 'OPERATIONS', image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80', imageAlt: 'Organized warehouse operations and inventory.' },
+    { title: 'Real estate', description: 'Make property discovery, lead follow-up, tenant communication, and portfolio operations easier to manage.', href: '/industries/real-estate', label: 'PROPERTY', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80', imageAlt: 'Modern commercial buildings in a city.' },
+    { title: 'Professional services', description: 'Automate intake and delivery workflows, organize company knowledge, and connect client operations.', href: '/industries/professional-services', label: 'SERVICES', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80', imageAlt: 'A bright modern office for a professional team.' },
+    { title: 'Media & digital content', description: 'Bring content, publishing workflows, audience discovery, and search visibility together.', href: '/industries/media-entertainment', label: 'CONTENT', image: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80', imageAlt: 'A camera operator working on a video production.' },
   ],
   perspectiveTitle: 'Learn the context before shaping the solution.',
   perspective: 'Industry knowledge matters because the details matter. We ask what people do, what they cannot change, and which constraints the software has to respect.',
@@ -23,8 +24,8 @@ const page = {
   ctaTitle: 'Your industry has its own edge cases.',
   ctaDescription: 'Tell us where standard software or workflows stop fitting your day-to-day reality.',
   secondaryHref: '/services', secondaryLabel: 'Explore our capabilities',
-  image: 'https://images.unsplash.com/photo-1603201667230-bd139210db18?auto=format&fit=crop&w=1800&q=85',
-  imageAlt: 'A team discussing work around a laptop.', imageCredit: 'Cherrydeck', imageCreditUrl: 'https://unsplash.com/@cherrydeck?utm_source=easoftlab&utm_medium=referral',
+  image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=85',
+  imageAlt: 'A small team collaborating around a table.', imageCredit: 'Unsplash', imageCreditUrl: 'https://unsplash.com/',
 };
 ---
-<Layout title="Industry Software Solutions | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>
+<Layout title="AI, Automation & Software by Industry | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>

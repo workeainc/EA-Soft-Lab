@@ -33,7 +33,7 @@ export interface Props {
 
 const {
   title,
-  description = "EA Soft Lab - Innovative Software Solutions for Modern Businesses. We specialize in custom software development, web applications, and digital transformation services.",
+  description = "EA Soft Lab helps businesses apply AI, automate workflows, connect business systems, build custom software, and improve search visibility.",
   image = "/og-image.jpg",
   canonicalURL = Astro.url,
   type = "website",
@@ -41,8 +41,8 @@ const {
   modifiedTime,
   author = "EA Soft Lab",
   section,
-  tags = ["software development", "web applications", "digital transformation", "custom software"],
-  keywords = ["software development", "web applications", "custom software", "digital transformation"],
+  tags = ["AI solutions", "business automation", "custom software", "GEO", "AEO", "technical SEO"],
+  keywords = ["AI agents", "business process automation", "custom software", "CRM ERP integration", "GEO", "AEO", "technical SEO"],
   canonical,
   noindex = false,
   nofollow = false,
@@ -91,7 +91,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
           "@type": "Organization",
           "name": "EA Soft Lab",
           "url": "https://easoftlab.com",
-          "description": "We design and build digital products, platforms, and custom software.",
+          "description": "We help businesses apply AI, automate workflows, connect systems, build custom software, and improve search visibility.",
           "email": "contact@easoftlab.com"
         })} />
         <script type="application/ld+json" set:html={JSON.stringify({

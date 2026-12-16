@@ -1,0 +1,7 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import DetailPage from '../../components/DetailPage.astro';
+import { plannedProducts } from '../../data/planned-products.js';
+const page = plannedProducts['ai-commerce-agent'];
+---
+<Layout title="AI Commerce Agent — Planned Product | EA Soft Lab" description={page.description} type="service"><DetailPage {...page} /></Layout>

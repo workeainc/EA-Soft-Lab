@@ -1,0 +1,7 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import DetailPage from '../../components/DetailPage.astro';
+import { coreServices } from '../../data/core-services.js';
+const page = coreServices['business-automation'];
+---
+<Layout title="Business Process Automation | EA Soft Lab" description={page.description} type="service"><DetailPage {...page} /></Layout>

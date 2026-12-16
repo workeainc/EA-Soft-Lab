@@ -2,26 +2,26 @@
 import Layout from '../layouts/Layout.astro';
 import CategoryPage from '../components/CategoryPage.astro';
 const page = {
-  title: 'Small products. Clear purpose.', eyebrow: 'PRODUCTS / EA SOFT LAB',
-  description: 'Explore focused product ideas and practical software tools. Each one starts with a task worth making simpler.',
-  sectionTitle: 'Products and experiments', sectionDescription: 'See what is available, what we are exploring, and where a product could be shaped around your needs.',
+  title: 'Our product ideas start with real business work.', eyebrow: 'PRODUCTS / EA SOFT LAB',
+  description: 'We are shaping a focused set of AI and automation products for commerce, company knowledge, and recurring workflows. These concepts are planned offerings; contact us to discuss a custom solution today.',
+  sectionTitle: 'Planned product concepts', sectionDescription: 'These products are in planning. Their scope and availability will be confirmed before launch; we welcome conversations with businesses interested in shaping an early version.',
   items: [
-    { title: 'SaaS platform', description: 'A product foundation to explore accounts, workflows, and operational fit.', href: '/products/saas-platform', label: 'PLATFORM' },
-    { title: 'Development tools', description: 'Focused utilities for common development and digital-work tasks.', href: '/products/tools', label: 'UTILITIES' },
-    { title: 'In development', description: 'What we are considering next—and why we wait until it is useful.', href: '/products/coming-soon', label: 'IN PROGRESS' },
+    { title: 'AI Commerce Agent', description: 'A planned assistant for product discovery, customer questions, and commerce workflows.', href: '/products/ai-commerce-agent', label: 'PLANNED / COMMERCE', image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80', imageAlt: 'A customer completing a card payment at checkout.' },
+    { title: 'AI Business Assistant', description: 'A planned company knowledge assistant to help employees find trusted information and prepare reports.', href: '/products/ai-business-assistant', label: 'PLANNED / KNOWLEDGE', image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80', imageAlt: 'Colleagues collaborating around a shared project.' },
+    { title: 'Smart Workflow Automation', description: 'A planned way to coordinate approvals, task ownership, reminders, and connected business tools.', href: '/products/smart-workflow-automation', label: 'PLANNED / OPERATIONS', image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80', imageAlt: 'Colleagues reviewing a business workflow together.' },
   ],
-  perspectiveTitle: 'A product is only useful when it fits the work around it.',
-  perspective: 'We keep the promise small and the purpose clear. No feature list for its own sake; a product should make one real task easier to complete.',
+  perspectiveTitle: 'A product should earn trust by solving a specific task.',
+  perspective: 'We will validate the problem, data needs, integrations, and operating model before promising a launch. Product pages describe concepts, not currently available software.',
   steps: [
     { title: 'Name the task', description: 'Be specific about who needs the tool and what they are trying to do.' },
     { title: 'Keep the first version focused', description: 'Make the core path reliable before adding options.' },
     { title: 'Let real use guide the next release', description: 'Change the product when feedback shows a real need.' },
   ],
-  ctaTitle: 'Need a product shaped for your business?',
-  ctaDescription: 'We can start with your use case and work out whether a product, platform, or custom build fits.',
+  ctaTitle: 'Want to help shape a product—or solve the need now?',
+  ctaDescription: 'Talk with us about your use case. We can discuss the planned product direction or design a client-specific solution.',
   secondaryHref: '/services/saas-development', secondaryLabel: 'Explore SaaS development',
-  image: 'https://images.unsplash.com/photo-1759884247381-d7222dd72dec?auto=format&fit=crop&w=1800&q=85',
-  imageAlt: 'A software developer working with code on a laptop.', imageCredit: 'Compagnons', imageCreditUrl: 'https://unsplash.com/@sigmund?utm_source=easoftlab&utm_medium=referral',
+  image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85',
+  imageAlt: 'Colleagues collaborating around a shared project.', imageCredit: 'Unsplash', imageCreditUrl: 'https://unsplash.com/',
 };
 ---
-<Layout title="EA Soft Lab Products & Tools" description={page.description}><CategoryPage {...page} /></Layout>
+<Layout title="Planned AI & Automation Products | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>

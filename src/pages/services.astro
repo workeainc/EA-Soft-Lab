@@ -2,30 +2,32 @@
 import Layout from '../layouts/Layout.astro';
 import CategoryPage from '../components/CategoryPage.astro';
 const page = {
-  title: 'Software that starts with the work.', eyebrow: 'SERVICES / DESIGN & ENGINEERING',
-  description: 'A focused team for the product decisions, design, and engineering behind useful software. Start with one stubborn workflow or a product ready for its next chapter.',
-  sectionTitle: 'Where we can help', sectionDescription: 'Choose a capability to explore. We’ll connect the pieces around the problem you need to solve.',
+  title: 'AI, automation, and software for better business.', eyebrow: 'SERVICES / BUILD · INNOVATE · GROW',
+  description: 'EA Soft Lab helps businesses reduce repetitive work, improve customer journeys, connect essential systems, and build useful digital products. We start with the problem and shape the right technology around it.',
+  sectionTitle: 'Our core services', sectionDescription: 'Explore the main ways we help. Each engagement starts with your goals, current tools, users, and the practical outcome you want to improve.',
   items: [
-    { title: 'Web platforms', description: 'Web products and customer experiences, designed around clear journeys.', href: '/services/web-development', label: '01 / BUILD' },
-    { title: 'Mobile apps', description: 'Useful mobile products for customers and teams on the move.', href: '/services/mobile-development', label: '02 / BUILD' },
-    { title: 'Custom software', description: 'Systems shaped to fit the processes that make your business distinct.', href: '/services/custom-software', label: '03 / CONNECT' },
-    { title: 'Product design', description: 'Research, flows, prototypes, and interfaces that make sense to people.', href: '/services/ui-ux-design', label: '04 / DESIGN' },
-    { title: 'SaaS development', description: 'The product thinking and platform engineering behind subscription software.', href: '/services/saas-development', label: '05 / PRODUCT' },
-    { title: 'Business systems', description: 'CRM, ERP, and operational tools that help information move across teams.', href: '/services/crm-erp', label: '06 / OPERATE' },
-    { title: 'Creative workflows', description: 'Image and media tools that reduce repeat work without losing human review.', href: '/services/image-tools', label: '07 / STREAMLINE' },
+    { title: 'AI agents & intelligent systems', description: 'Customer support and sales assistants, document intelligence, and company knowledge tools.', href: '/services/ai-solutions', label: 'AI SYSTEMS', image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80', imageAlt: 'A person working hands-on with technology at a desk.' },
+    { title: 'Business process automation', description: 'Workflows, approvals, CRM follow-ups, and e-commerce operations with clear human oversight.', href: '/services/business-automation', label: 'AUTOMATION', image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80', imageAlt: 'Colleagues reviewing a business workflow together.' },
+    { title: 'Custom software & SaaS', description: 'Web and mobile apps, subscription products, APIs, and custom platforms.', href: '/services/software-development', label: 'SOFTWARE', image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80', imageAlt: 'A person using a laptop to work through a digital product.' },
+    { title: 'CRM, ERP & enterprise integration', description: 'Connect customer, sales, inventory, employee, and operational systems.', href: '/services/enterprise-solutions', label: 'BUSINESS SYSTEMS', image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80', imageAlt: 'An engineer collaborating on a technical system.' },
+    { title: 'GEO, AEO & technical SEO', description: 'Improve technical foundations, useful content structure, and search visibility across answer experiences.', href: '/services/search-ai-visibility', label: 'SEARCH VISIBILITY', image: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80', imageAlt: 'A team reviewing website content and business information.' },
+    { title: 'Web & mobile product delivery', description: 'Research, interface design, web platforms, and mobile apps shaped around real customer and team needs.', href: '/services/web-development', label: 'PRODUCT DELIVERY', image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80', imageAlt: 'A team collaborating around a shared project.' },
+    { title: 'E-commerce automation', description: 'Connect online orders, inventory, fulfillment, customer updates, and support.', href: '/industries/ecommerce', label: 'COMMERCE', image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80', imageAlt: 'A customer completing a card payment at checkout.' },
+    { title: 'Business intelligence & analytics', description: 'Make reporting, sales performance, and customer information easier to act on.', href: '/services/enterprise-solutions', label: 'DATA & INSIGHT', image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80', imageAlt: 'A person reviewing information on a laptop screen.' },
+    { title: 'Cloud, security & ongoing support', description: 'Plan deployment, monitoring, maintenance, and security-minded data protection around your systems.', href: '/services/infrastructure-support', label: 'CLOUD & OPERATIONS', image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80', imageAlt: 'An engineer collaborating on a technical system.' },
   ],
-  perspectiveTitle: 'One connected team, from the first conversation to the release.',
-  perspective: 'The right work can start with strategy, a prototype, a new system, or a focused improvement to what you already have. We help you set the boundary before the build begins.',
+  perspectiveTitle: 'One connected team, from the first question to useful change.',
+  perspective: 'The right work can begin with an AI pilot, a workflow improvement, a new product, or a connection between systems. We help you understand the need, select the right first step, and make progress visible.',
   steps: [
     { title: 'Frame the problem', description: 'Understand the people, process, and outcome before picking features.' },
     { title: 'Choose the first useful step', description: 'Set a scope your team can review and learn from.' },
     { title: 'Build with the people using it', description: 'Keep decisions and progress visible through delivery.' },
   ],
-  ctaTitle: 'Bring us the part that feels harder than it should.',
-  ctaDescription: 'We’ll help make the problem clearer and outline a practical way forward.',
-  secondaryHref: '/portfolio', secondaryLabel: 'Explore project patterns',
+  ctaTitle: 'Bring us the work that feels harder than it should.',
+  ctaDescription: 'We’ll help clarify the problem, review the options, and outline a practical way forward.',
+  secondaryHref: '/portfolio', secondaryLabel: 'See the problems we help solve',
   image: 'https://images.unsplash.com/photo-1581091877018-dac6a371d50f?auto=format&fit=crop&w=1800&q=85',
   imageAlt: 'An engineer and colleague discussing information on a whiteboard.', imageCredit: 'ThisisEngineering', imageCreditUrl: 'https://unsplash.com/@thisisengineering?utm_source=easoftlab&utm_medium=referral',
 };
 ---
-<Layout title="Software Design & Development Services | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>
+<Layout title="AI, Automation & Software Services | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>

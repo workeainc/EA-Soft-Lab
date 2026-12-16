@@ -181,7 +181,7 @@ export const industryPages = {
       { title: 'Connect the commerce stack', description: 'Prioritize the data and integrations behind a reliable customer promise.' },
       { title: 'Improve one journey at a time', description: 'Ship the highest-value improvements and learn from customer behavior.' },
     ],
-    relatedHref: '/services/web-development', relatedLabel: 'Explore web platforms',
+    relatedHref: '/services/business-automation', relatedLabel: 'Explore commerce automation',
     ctaTitle: 'Where does the customer journey lose momentum?', ctaDescription: 'Let’s map the gap between what shoppers expect and what your systems can deliver.',
   },
   education: {
@@ -202,7 +202,7 @@ export const industryPages = {
       { title: 'Design the learning journey', description: 'Test enrollment, access, coursework, progress, and support flows.' },
       { title: 'Pilot and improve', description: 'Introduce changes carefully and make room for feedback from the people using them.' },
     ],
-    relatedHref: '/services/custom-software', relatedLabel: 'Explore custom systems',
+    relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI and intelligent systems',
     ctaTitle: 'What would help learners and educators most?', ctaDescription: 'Start with one important task and the barriers people face today.',
   },
   healthcare: {
@@ -223,7 +223,7 @@ export const industryPages = {
       { title: 'Design for safe use', description: 'Review access, error prevention, accessibility, and exception paths.' },
       { title: 'Deliver with care', description: 'Pilot with the right stakeholders and resolve operational concerns before expansion.' },
     ],
-    relatedHref: '/services/crm-erp', relatedLabel: 'Explore connected systems',
+    relatedHref: '/services/enterprise-solutions', relatedLabel: 'Explore connected systems',
     ctaTitle: 'Let’s start with the people providing and receiving care.', ctaDescription: 'We can help find a practical improvement that respects your environment.',
   },
   logistics: {
@@ -244,7 +244,7 @@ export const industryPages = {
       { title: 'Design for exceptions', description: 'Prioritize the delays and changes that create the most downstream work.' },
       { title: 'Connect and refine', description: 'Release the highest-value workflow and improve it alongside daily operations.' },
     ],
-    relatedHref: '/services/crm-erp', relatedLabel: 'Explore business systems',
+    relatedHref: '/services/business-automation', relatedLabel: 'Explore workflow automation',
     ctaTitle: 'Where does information arrive too late?', ctaDescription: 'Let’s identify the handoff or status gap creating the most operational drag.',
   },
   'media-entertainment': {
@@ -265,7 +265,7 @@ export const industryPages = {
       { title: 'Shape the audience journey', description: 'Explore navigation, discovery, and the moments that keep people engaged.' },
       { title: 'Build for the operating team', description: 'Deliver the tools and interfaces that make the publishing model sustainable.' },
     ],
-    relatedHref: '/services/web-development', relatedLabel: 'Explore web platforms',
+    relatedHref: '/services/search-ai-visibility', relatedLabel: 'Explore search and AI visibility',
     ctaTitle: 'What should your audience be able to find or do?', ctaDescription: 'Let’s connect the content experience to the workflows behind it.',
   },
   'real-estate': {
@@ -286,7 +286,7 @@ export const industryPages = {
       { title: 'Connect people and records', description: 'Map the information and ownership needed at each step.' },
       { title: 'Improve with feedback', description: 'Release changes in a way that lets teams and clients shape what follows.' },
     ],
-    relatedHref: '/services/web-development', relatedLabel: 'Explore web platforms',
+    relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI and intelligent systems',
     ctaTitle: 'Which property journey needs to be easier?', ctaDescription: 'Start with the point where clients or teams lose clarity today.',
   },
 };
@@ -314,8 +314,8 @@ export const productPages = {
     ctaTitle: 'Let’s see whether this platform fits your product.', ctaDescription: 'Bring your model and key workflow; we’ll help make the fit and gaps clear.',
   },
   tools: {
-    eyebrow: 'PRODUCTS / DEVELOPMENT TOOLS', title: 'Small tools for the work between bigger releases.',
-    description: 'Explore focused software utilities that can simplify common development, content, and operations tasks without adding a new platform to manage.',
+    eyebrow: 'PRODUCTS / TOOL CONCEPTS', title: 'Small tools for a task worth making simpler.',
+    description: 'We are exploring focused software utilities for common development, content, and operations tasks. This page describes the product direction; it is not a list of currently available tools.',
     focus: ['One clear job per tool', 'A low-friction workflow', 'Useful output you can take with you'],
     sectionEyebrow: 'Useful by design', sectionTitle: 'A tool should remove a step, not create a new process.',
     sectionBody: 'The best utility is easy to understand, quick to use, and honest about what it can do. We build practical helpers around a specific task and keep their boundaries clear.',
@@ -335,8 +335,8 @@ export const productPages = {
     ctaTitle: 'Have a small task worth making simpler?', ctaDescription: 'Tell us what people repeat, check, or convert by hand.',
   },
   'coming-soon': {
-    eyebrow: 'PRODUCTS / IN DEVELOPMENT', title: 'New tools should earn their place.',
-    description: 'We’re shaping a small set of practical tools around everyday product and operations work. We’ll share each one when it is ready to be useful.',
+    eyebrow: 'PRODUCTS / ROADMAP', title: 'New products should earn their place.',
+    description: 'Our AI Commerce Agent, AI Business Assistant, and Smart Workflow Automation are planned product concepts. Their scope and availability will be confirmed after validation.',
     focus: ['A clear problem before a launch date', 'A small, dependable first release', 'Useful feedback from real workflows'],
     sectionEyebrow: 'No empty countdowns', sectionTitle: 'We would rather release something useful than promise a date.',
     sectionBody: 'The next tool should solve a specific recurring task, be understandable without a manual, and make its limits clear. That is the bar we are using as we choose what to build.',
@@ -352,7 +352,7 @@ export const productPages = {
       { title: 'Prototype', description: 'Check that the interaction is clear before adding complexity.' },
       { title: 'Release when ready', description: 'Publish a dependable version, then listen to how it is used.' },
     ],
-    relatedHref: '/products/tools', relatedLabel: 'Explore current tools',
+    relatedHref: '/products', relatedLabel: 'Explore planned product concepts',
     ctaTitle: 'What small tool would save you time?', ctaDescription: 'Share the task you would like us to look at next.',
   },
 };
@@ -366,26 +366,26 @@ const photo = (id, alt, credit, handle) => ({
 
 const pagePhotos = {
   services: {
-    'web-development': photo('photo-1759884247381-d7222dd72dec', 'A software developer working with code on a laptop.', 'Compagnons', '@sigmund'),
+    'web-development': photo('photo-1516321318423-f06f85e504b3', 'A person using a laptop to work through a digital product.', 'Unsplash', ''),
     'mobile-development': photo('photo-1778010955372-fbf7a4a0207b', 'A hand holding a smartphone with a colorful interface.', 'Gavin Phillips', '@gavinspavin'),
     'custom-software': photo('photo-1581091877018-dac6a371d50f', 'An engineer and colleague discussing information on a whiteboard.', 'ThisisEngineering', '@thisisengineering'),
-    'ui-ux-design': photo('photo-1603201667230-bd139210db18', 'A team discussing a product together around a laptop.', 'Cherrydeck', '@cherrydeck'),
-    'saas-development': photo('photo-1759884247381-d7222dd72dec', 'A software developer working with code on a laptop.', 'Compagnons', '@sigmund'),
+    'ui-ux-design': photo('photo-1521737711867-e3b97375f902', 'A team collaborating around a shared project.', 'Unsplash', ''),
+    'saas-development': photo('photo-1522071820081-009f0129c71c', 'A small team working together around a table.', 'Unsplash', ''),
     'crm-erp': photo('photo-1721937127582-ed331de95a04', 'Warehouse aisles showing organized inventory and stock.', 'Ashley', '@ashleynva'),
-    'image-tools': photo('photo-1765372860684-69f0e2524694', 'A camera and lighting setup in a small creative studio.', 'Erfan Ro', '@erfanro'),
+    'image-tools': photo('photo-1574717024653-61fd2cf4d44d', 'A camera operator working on a video production.', 'Unsplash', ''),
   },
   industries: {
-    ecommerce: photo('photo-1768884919500-1d567af12afb', 'Merchandise displayed across a retail store shelf.', 'Kouji Tsuru', '@pafuxu'),
-    education: photo('photo-1752564291723-bb816a3dfb33', 'A student learning with a laptop in a classroom.', 'Matheu Richard', '@arrm00'),
-    healthcare: photo('photo-1659353888477-6e6aab941b55', 'A doctor holding a tablet for digital work.', 'Fotos', '@fotospk'),
-    logistics: photo('photo-1721937127582-ed331de95a04', 'Warehouse shelves and pallets of inventory.', 'Ashley', '@ashleynva'),
-    'real-estate': photo('photo-1761451334799-1739a0ea1722', 'A modern office building with rooftop greenery.', 'Tsuyoshi Kozu', '@tsuyoshikozu'),
-    'media-entertainment': photo('photo-1765372860684-69f0e2524694', 'A lit creative studio prepared for media production.', 'Erfan Ro', '@erfanro'),
+    ecommerce: photo('photo-1556742049-0cfed4f6a45d', 'A shopper paying at a retail checkout.', 'Unsplash', ''),
+    education: photo('photo-1509062522246-3755977927d7', 'Students learning together in a classroom.', 'Unsplash', ''),
+    healthcare: photo('photo-1576091160399-112ba8d25d1d', 'Healthcare professionals discussing a care workflow.', 'Unsplash', ''),
+    logistics: photo('photo-1586528116311-ad8dd3c8310d', 'Organized warehouse operations and inventory.', 'Unsplash', ''),
+    'real-estate': photo('photo-1486406146926-c627a92ad1ab', 'Modern commercial buildings in a city.', 'Unsplash', ''),
+    'media-entertainment': photo('photo-1574717024653-61fd2cf4d44d', 'A camera operator working on a video production.', 'Unsplash', ''),
   },
   products: {
-    'saas-platform': photo('photo-1759884247381-d7222dd72dec', 'A software developer working with code on a laptop.', 'Compagnons', '@sigmund'),
+    'saas-platform': photo('photo-1516321318423-f06f85e504b3', 'A person using a laptop to work through a digital product.', 'Unsplash', ''),
     tools: photo('photo-1778010955372-fbf7a4a0207b', 'A smartphone showing a user interface.', 'Gavin Phillips', '@gavinspavin'),
-    'coming-soon': photo('photo-1603201667230-bd139210db18', 'A team discussing work around a laptop.', 'Cherrydeck', '@cherrydeck'),
+    'coming-soon': photo('photo-1522071820081-009f0129c71c', 'A team discussing work around a laptop.', 'Unsplash', ''),
   },
 };
 

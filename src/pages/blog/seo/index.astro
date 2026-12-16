@@ -2,26 +2,26 @@
 import Layout from '../../../layouts/Layout.astro';
 import CategoryPage from '../../../components/CategoryPage.astro';
 const page = {
-  title: 'Make useful information easier to find.', eyebrow: 'JOURNAL / SEARCH & DISCOVERABILITY',
-  description: 'Search visibility begins with a site people can understand: clear pages, helpful links, and content that answers a real question.',
-  sectionTitle: 'Explore the topic', sectionDescription: 'Practical starting points for teams improving their site structure and search experience.',
+  title: 'Make useful information easier to discover.', eyebrow: 'JOURNAL / SEARCH & AI VISIBILITY',
+  description: 'Technical SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) all depend on useful content, clear structure, and a site people can access.',
+  sectionTitle: 'Explore search visibility', sectionDescription: 'Practical starting points for improving technical foundations, clear answers, and content understanding across traditional and AI search experiences.',
   items: [
-    { title: 'Website discoverability', description: 'A practical guide to page purpose, navigation, technical basics, and review.', href: '/blog/how-to-optimize-website-seo', label: 'PRACTICAL GUIDE' },
-    { title: 'Useful content structure', description: 'Organize related information so people can understand what to read next.', href: '/knowledge-hub', label: 'KNOWLEDGE HUB' },
-    { title: 'Site experience and speed', description: 'Make everyday website tasks clear, responsive, and easier to complete.', href: '/services/web-development', label: 'WEB PLATFORMS' },
+    { title: 'Technical SEO', description: 'Review crawlability, indexation, page experience, structured data, and internal links.', href: '/services/search-ai-visibility', label: 'TECHNICAL FOUNDATIONS', image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80', imageAlt: 'A person reviewing information and charts on a laptop.' },
+    { title: 'AEO: answer readiness', description: 'Organize useful pages around clear questions, direct answers, and supporting evidence.', href: '/services/search-ai-visibility', label: 'ANSWER EXPERIENCE', image: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80', imageAlt: 'A team reviewing website information.' },
+    { title: 'GEO: generative search visibility', description: 'Build on technical SEO with original, useful information and visibility measurement—without citation guarantees.', href: '/services/search-ai-visibility', label: 'AI SEARCH', image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80', imageAlt: 'A person using a laptop to review digital information.' },
   ],
-  perspectiveTitle: 'Search is one route to a good answer.',
-  perspective: 'A useful page should make sense when someone arrives from search, a shared link, or the navigation. Design each page around its purpose and make the next step easy to spot.',
+  perspectiveTitle: 'Build visibility on information people can trust.',
+  perspective: 'Search engines and AI answer products change over time, so no method guarantees rankings or citations. A strong foundation remains useful: accessible pages, accurate information, clear authorship, and content that answers real questions.',
   steps: [
     { title: 'Clarify the page', description: 'State what it helps the reader understand or do.' },
     { title: 'Connect related ideas', description: 'Link to the relevant next question, service, or detail.' },
     { title: 'Review and improve', description: 'Use real questions and site signals to find gaps.' },
   ],
-  ctaTitle: 'Let’s make the site easier to understand.',
-  ctaDescription: 'We can help with information structure, product journeys, and web development.',
-  secondaryHref: '/services/web-development', secondaryLabel: 'Explore web development',
-  image: 'https://images.unsplash.com/photo-1759884247381-d7222dd72dec?auto=format&fit=crop&w=1800&q=85',
-  imageAlt: 'A software developer working with code on a laptop.', imageCredit: 'Compagnons', imageCreditUrl: 'https://unsplash.com/@sigmund?utm_source=easoftlab&utm_medium=referral',
+  ctaTitle: 'Let’s make your business information easier to find and understand.',
+  ctaDescription: 'We can review technical SEO, answer-focused content, and AI search visibility as parts of one practical plan.',
+  secondaryHref: '/services/search-ai-visibility', secondaryLabel: 'Explore search visibility services',
+  image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=85',
+  imageAlt: 'A person reviewing information and charts on a laptop.', imageCredit: 'Unsplash', imageCreditUrl: 'https://unsplash.com/',
 };
 ---
-<Layout title="Search & Discoverability Notes | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>
+<Layout title="Technical SEO, GEO & AEO | EA Soft Lab" description={page.description}><CategoryPage {...page} /></Layout>
