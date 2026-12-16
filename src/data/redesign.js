@@ -21,6 +21,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/ui-ux-design', relatedLabel: 'Explore product design',
     ctaTitle: 'Let’s make your next web experience easier to use.', ctaDescription: 'Tell us what people need to do and what gets in their way today.',
+    interfacePreview: { kind: 'workspace', heading: 'Web platform workspace' },
   },
   'mobile-development': {
     eyebrow: 'SERVICES / MOBILE APPS',
@@ -44,6 +45,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/ui-ux-design', relatedLabel: 'Explore product design',
     ctaTitle: 'Have a mobile idea? Let’s test the need first.', ctaDescription: 'We’ll help you work out whether an app is the right answer and what to build first.',
+    interfacePreview: { kind: 'commerce', heading: 'Mobile service experience' },
   },
   'custom-software': {
     eyebrow: 'SERVICES / CUSTOM SOFTWARE',
@@ -67,6 +69,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/crm-erp', relatedLabel: 'Explore business systems',
     ctaTitle: 'Show us the workaround you’re ready to retire.', ctaDescription: 'We’ll help you map the problem and choose a practical first step.',
+    interfacePreview: { kind: 'workflow', heading: 'Custom operations workspace' },
   },
   'ui-ux-design': {
     eyebrow: 'SERVICES / PRODUCT DESIGN',
@@ -90,6 +93,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/web-development', relatedLabel: 'Explore web platforms',
     ctaTitle: 'Let’s make the next interaction clearer.', ctaDescription: 'Bring us a product flow, early idea, or interface that needs a thoughtful reset.',
+    interfacePreview: { kind: 'workspace', heading: 'Product design prototype' },
   },
   'saas-development': {
     eyebrow: 'SERVICES / SAAS PRODUCTS',
@@ -113,6 +117,7 @@ export const servicePages = {
     ],
     relatedHref: '/products/saas-platform', relatedLabel: 'Explore the SaaS platform',
     ctaTitle: 'Move the product idea toward a first release.', ctaDescription: 'We can help you separate the essential product from the features that can wait.',
+    interfacePreview: { kind: 'workspace', heading: 'SaaS product workspace' },
   },
   'crm-erp': {
     eyebrow: 'SERVICES / BUSINESS SYSTEMS',
@@ -136,6 +141,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/custom-software', relatedLabel: 'Explore custom software',
     ctaTitle: 'Start with the workflow that costs you the most.', ctaDescription: 'We’ll help identify where better-connected systems could make a difference.',
+    interfacePreview: { kind: 'crm', heading: 'CRM and ERP operations' },
   },
   'image-tools': {
     eyebrow: 'SERVICES / CREATIVE WORKFLOWS',
@@ -159,6 +165,7 @@ export const servicePages = {
     ],
     relatedHref: '/services/custom-software', relatedLabel: 'Explore custom workflows',
     ctaTitle: 'Let’s make the asset workflow easier to manage.', ctaDescription: 'Show us where files, feedback, or approvals slow the work down.',
+    interfacePreview: { kind: 'workflow', heading: 'Creative asset workflow' },
   },
 };
 
@@ -183,6 +190,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/business-automation', relatedLabel: 'Explore commerce automation',
     ctaTitle: 'Where does the customer journey lose momentum?', ctaDescription: 'Let’s map the gap between what shoppers expect and what your systems can deliver.',
+    interfacePreview: { kind: 'commerce', heading: 'Commerce operations workspace' },
   },
   education: {
     eyebrow: 'INDUSTRIES / EDUCATION', title: 'Make learning easier to access and easier to support.',
@@ -204,6 +212,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI and intelligent systems',
     ctaTitle: 'What would help learners and educators most?', ctaDescription: 'Start with one important task and the barriers people face today.',
+    interfacePreview: { kind: 'assistant', heading: 'Learning support assistant' },
   },
   healthcare: {
     eyebrow: 'INDUSTRIES / HEALTHCARE', title: 'Technology that supports care without getting in the way.',
@@ -225,6 +234,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/enterprise-solutions', relatedLabel: 'Explore connected systems',
     ctaTitle: 'Let’s start with the people providing and receiving care.', ctaDescription: 'We can help find a practical improvement that respects your environment.',
+    interfacePreview: { kind: 'crm', heading: 'Care coordination workspace' },
   },
   logistics: {
     eyebrow: 'INDUSTRIES / LOGISTICS', title: 'Make movement, status, and next steps easier to see.',
@@ -246,6 +256,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/business-automation', relatedLabel: 'Explore workflow automation',
     ctaTitle: 'Where does information arrive too late?', ctaDescription: 'Let’s identify the handoff or status gap creating the most operational drag.',
+    interfacePreview: { kind: 'cloud', heading: 'Logistics operations view' },
   },
   'media-entertainment': {
     eyebrow: 'INDUSTRIES / MEDIA', title: 'Help great content reach the people looking for it.',
@@ -267,6 +278,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/search-ai-visibility', relatedLabel: 'Explore search and AI visibility',
     ctaTitle: 'What should your audience be able to find or do?', ctaDescription: 'Let’s connect the content experience to the workflows behind it.',
+    interfacePreview: { kind: 'workspace', heading: 'Publishing and content workspace' },
   },
   'real-estate': {
     eyebrow: 'INDUSTRIES / REAL ESTATE', title: 'Make property decisions easier to navigate.',
@@ -288,6 +300,7 @@ export const industryPages = {
     ],
     relatedHref: '/services/ai-solutions', relatedLabel: 'Explore AI and intelligent systems',
     ctaTitle: 'Which property journey needs to be easier?', ctaDescription: 'Start with the point where clients or teams lose clarity today.',
+    interfacePreview: { kind: 'crm', heading: 'Property inquiry workspace' },
   },
 };
 
@@ -312,6 +325,7 @@ export const productPages = {
     ],
     relatedHref: '/services/saas-development', relatedLabel: 'Explore SaaS development',
     ctaTitle: 'Let’s see whether this platform fits your product.', ctaDescription: 'Bring your model and key workflow; we’ll help make the fit and gaps clear.',
+    interfacePreview: { kind: 'workspace', heading: 'SaaS platform workspace' },
   },
   tools: {
     eyebrow: 'PRODUCTS / TOOL CONCEPTS', title: 'Small tools for a task worth making simpler.',
@@ -333,6 +347,7 @@ export const productPages = {
     ],
     relatedHref: '/services/custom-software', relatedLabel: 'Explore custom software',
     ctaTitle: 'Have a small task worth making simpler?', ctaDescription: 'Tell us what people repeat, check, or convert by hand.',
+    interfacePreview: { kind: 'workflow', heading: 'Focused product tools' },
   },
   'coming-soon': {
     eyebrow: 'PRODUCTS / ROADMAP', title: 'New products should earn their place.',
@@ -354,6 +369,7 @@ export const productPages = {
     ],
     relatedHref: '/products', relatedLabel: 'Explore planned product concepts',
     ctaTitle: 'What small tool would save you time?', ctaDescription: 'Share the task you would like us to look at next.',
+    interfacePreview: { kind: 'commerce', heading: 'Planned product concepts' },
   },
 };
 
