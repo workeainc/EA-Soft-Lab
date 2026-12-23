@@ -1,62 +1,103 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import PhotoFeature from '../components/PhotoFeature.astro';
 
-const capabilities = [
-  { number: '01', title: 'AI agents & intelligent systems', copy: 'Customer support and sales assistants, document intelligence, and private company knowledge tools.', href: '/services/ai-solutions' },
-  { number: '02', title: 'Business process automation', copy: 'Automate workflows, approvals, customer follow-ups, and repetitive operational tasks.', href: '/services/business-automation' },
-  { number: '03', title: 'Custom software & SaaS', copy: 'Build web and mobile applications, SaaS products, and custom platforms around your business.', href: '/services/software-development' },
-  { number: '04', title: 'CRM, ERP & enterprise integration', copy: 'Connect customer, sales, inventory, and operational systems into a more useful whole.', href: '/services/enterprise-solutions' },
-  { number: '05', title: 'GEO, AEO & technical SEO', copy: 'Improve how your business content is structured and discovered across search and AI answer experiences.', href: '/services/search-ai-visibility' },
-  { number: '06', title: 'E-commerce automation', copy: 'Connect orders, inventory, fulfillment, customer updates, and service workflows across your online store.', href: '/industries/ecommerce' },
-  { number: '07', title: 'Business intelligence & analytics', copy: 'Bring sales, revenue, operations, and customer information into useful reporting and dashboards.', href: '/services/enterprise-solutions' },
-  { number: '08', title: 'Cloud, security & ongoing support', copy: 'Plan deployment, monitoring, maintenance, and data protection around the systems your business relies on.', href: '/services/infrastructure-support' },
+const serviceGroups = [
+  {
+    number: '01 / INTELLIGENCE', title: 'AI that has a real job to do.', description: 'Useful assistants and intelligent systems, grounded in your business and shaped around clear boundaries.', links: [
+      ['AI agents & assistants', '/services/ai-solutions'], ['AI customer and sales support', '/services/ai-solutions'], ['Document and knowledge intelligence', '/services/ai-solutions'], ['GEO, AEO & technical SEO', '/services/search-ai-visibility'],
+    ],
+  },
+  {
+    number: '02 / OPERATIONS', title: 'Less admin between the important work.', description: 'Make repeatable work easier to see, coordinate, and improve across the tools your team already uses.', links: [
+      ['Business process automation', '/services/business-automation'], ['CRM, ERP & integrations', '/services/enterprise-solutions'], ['E-commerce workflows', '/industries/ecommerce'], ['Cloud, DevOps & support', '/services/infrastructure-support'],
+    ],
+  },
+  {
+    number: '03 / PRODUCTS', title: 'Software made for the way people work.', description: 'From the first useful prototype to a dependable product, build the complete journey around real users.', links: [
+      ['Custom software & SaaS', '/services/software-development'], ['Web and mobile applications', '/services/web-development'], ['Product design & prototyping', '/services/ui-ux-design'], ['Product engineering', '/services/saas-development'],
+    ],
+  },
+  {
+    number: '04 / PARTNERSHIP', title: 'A practical team from first question to next release.', description: 'Bring business decisions, design, engineering, and ongoing improvement into one clear conversation.', links: [
+      ['How we work', '/about/company'], ['Industries we support', '/industries'], ['Planned product concepts', '/products'], ['Talk through a project', '/contact'],
+    ],
+  },
 ];
 
-const steps = [
-  { number: '01', title: 'Understand the work', copy: 'We learn how your business runs, where friction lives, and what success would change.' },
-  { number: '02', title: 'Make the plan visible', copy: 'Together we agree on scope, priorities, risks, and the first useful release.' },
-  { number: '03', title: 'Design and build', copy: 'Your team sees progress early, gives feedback, and helps steer the product.' },
-  { number: '04', title: 'Launch and improve', copy: 'We help you release with care and decide what is worth improving next.' },
+const stages = [
+  ['Understand', 'Start with the customer, team, and business problem.'],
+  ['Shape', 'Map the journey, test assumptions, and decide what is worth building.'],
+  ['Build', 'Deliver a useful first release in clear, reviewable steps.'],
+  ['Improve', 'Learn from real use and keep the product healthy as needs change.'],
+];
+
+const principles = [
+  ['AI with judgement', 'Use AI where it helps the task. Keep people responsible for decisions that need context.'],
+  ['Clear progress', 'Agree on priorities, ownership, and the next review so the work stays understandable.'],
+  ['Built to be yours', 'Make practical choices about your data, code, integrations, and the team who will maintain them.'],
+  ['Useful over flashy', 'Focus on the customer journey and business outcome before adding technology for its own sake.'],
+];
+
+const faqs = [
+  ['What kind of projects does EA Soft Lab take on?', 'We work on AI assistants, business automation, custom software and SaaS, connected business systems, and search visibility. We start by understanding the task and then agree on a realistic scope.'],
+  ['Can you work with the systems we already use?', 'Yes. We first map the current tools, data, owners, and handoffs. From there we can recommend what to connect, configure, improve, or build.'],
+  ['How do you decide whether AI is the right fit?', 'We look at the task, the information it depends on, the cost of an incorrect answer, and the points where a person should review or take over. Sometimes a straightforward workflow is the better solution.'],
+  ['Do you build a complete product or only a prototype?', 'We can help shape a concept, test a prototype, deliver a first release, or continue improving an existing product. The right starting point depends on what is already known and what needs evidence.'],
+  ['How do we get started?', 'Send a short description of the problem, who experiences it, and what tools are involved. We can use that to plan an initial conversation and decide whether there is a good fit.'],
 ];
 ---
 
-<Layout title="EA Soft Lab — AI, automation & software for business" description="EA Soft Lab builds AI assistants, business automation, custom software, and connected systems that help businesses reduce repetitive work and serve customers better.">
-  <main class="home-page">
-    <section class="home-hero">
-      <div class="home-hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> AI · automation · software · search visibility</p>
-        <h1>Build a smarter business with <span>AI and automation.</span></h1>
-        <p class="home-hero-lede">From intelligent assistants and automated workflows to custom software and AI search visibility, we help businesses reduce repetitive work, serve customers faster, and grow with confidence.</p>
-        <div class="home-hero-actions">
-          <a class="button button-dark" href="/contact">Talk about your project <span>↗</span></a>
-          <a class="text-link" href="/services">Explore our services <span>↓</span></a>
-        </div>
-        <p class="home-hero-note">Understand the work. Choose the right solution. Build for the people who use it.</p>
+<Layout title="EA Soft Lab — AI, Automation & Software for Business" description="EA Soft Lab helps businesses apply AI, automate operations, build software, connect systems, and improve search visibility.">
+  <main class="studio-home">
+    <section class="studio-hero" id="top">
+      <div class="studio-hero-title">
+        <p class="studio-kicker"><span></span> AI · AUTOMATION · SOFTWARE · SEARCH</p>
+        <h1>Make technology<br />work for <em>people.</em></h1>
       </div>
-
-      <PhotoFeature src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1500&q=85" alt="Engineers collaborating at a workbench on a real technology project" credit="ThisisEngineering" creditUrl="https://unsplash.com/@thisisengineering?utm_source=easoftlab&utm_medium=referral" caption="Useful technology starts with understanding the work." loading="eager" />
+      <div class="studio-image-rail" aria-label="Technology and teams at work">
+        <figure><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=82" alt="A team working together around a table" fetchpriority="high" /><figcaption>Good work starts together.</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=82" alt="Colleagues planning a business project" /><figcaption>Find the useful next step.</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=82" alt="A person using a laptop to work through a digital product" /><figcaption>Build around the real task.</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=82" alt="Engineers collaborating at a workbench" /><figcaption>Keep people in the loop.</figcaption></figure>
+      </div>
+      <div class="studio-hero-bottom">
+        <p>EA Soft Lab brings business thinking, AI, design, and engineering together to make everyday work simpler and digital products more useful.</p>
+        <div class="studio-hero-actions"><a class="studio-pill studio-pill-light" href="/contact">Talk through a project <span>↗</span></a><a class="studio-pill studio-pill-outline" href="/services">See what we do <span>↓</span></a></div>
+      </div>
+      <div class="studio-proofline"><span>START WITH A REAL NEED</span><b>Understand the work</b><i></i><b>Choose the right tool</b><i></i><b>Make progress visible</b></div>
     </section>
 
-    <section class="home-principles" aria-label="How we work">
-      <span>GOOD TECHNOLOGY STARTS WITH</span><b>A real business need</b><i></i><b>Clear priorities</b><i></i><b>People in the loop</b>
+    <section class="studio-intro studio-wrap">
+      <p class="studio-kicker">EA SOFT LAB / HOW WE THINK</p>
+      <div><h2>Technology should make the work feel <em>more human.</em></h2><p>We combine practical AI, thoughtful software, and a close understanding of how businesses operate. The result is a solution shaped around the people who use it and the outcomes the business needs.</p><a class="studio-text-link" href="/about/company">Meet EA Soft Lab <span>↗</span></a></div>
     </section>
 
-    <section class="home-services home-section" id="services">
-      <header class="home-section-heading"><div><p class="eyebrow">What we do</p><h2>Technology that moves<br />your business forward.</h2></div><p>Explore our core services, from AI and automation to software engineering, connected business systems, and search visibility.</p></header>
-      <div class="home-capability-grid">{capabilities.map((item) => <a class="home-capability" href={item.href}><span>{item.number}</span><h3>{item.title}<b>↗</b></h3><p>{item.copy}</p></a>)}</div>
-      <a class="text-link home-all-services" href="/services">See all services <span>↗</span></a>
+    <section class="studio-services" id="services">
+      <header class="studio-section-head studio-wrap"><p class="studio-kicker">WHAT WE CAN DO FOR YOU</p><h2>Understand it.<br />Shape it. Build it. Improve it.</h2><p>One connected team for the questions behind the product and the systems that make it work.</p></header>
+      <div class="studio-service-list">{serviceGroups.map((group) => <article class="studio-service-row"><div class="studio-service-main"><span class="studio-kicker">{group.number}</span><h3>{group.title}</h3><p>{group.description}</p></div><ul>{group.links.map(([label, href]) => <li><a href={href}>{label}<span>↗</span></a></li>)}</ul></article>)}</div>
+      <div class="studio-section-link studio-wrap"><a class="studio-text-link" href="/services">Explore all services <span>↗</span></a></div>
     </section>
 
-    <section class="home-outcomes">
-      <div class="home-outcomes-intro"><p class="eyebrow">Technology with a purpose</p><h2>Make everyday work simpler, faster, and more connected.</h2><p>We begin by understanding where time, customer attention, or useful information gets lost. Then we shape a solution around the improvement your team needs.</p><a class="text-link" href="/about/company">How we approach a project <span>↗</span></a></div>
-      <div class="home-outcome-list"><article><span>01</span><div><h3>Reduce repetitive work</h3><p>Automate routine steps and handoffs so your team can spend more time on work that needs human attention.</p></div></article><article><span>02</span><div><h3>Respond to customers sooner</h3><p>Use connected workflows and helpful AI tools to make customer questions and follow-ups easier to manage.</p></div></article><article><span>03</span><div><h3>Make better use of business information</h3><p>Bring systems and data together so teams can find context and make informed decisions.</p></div></article></div>
+    <section class="studio-paths studio-wrap">
+      <header class="studio-section-head"><p class="studio-kicker">TWO GOOD PLACES TO START</p><h2>Improve how the business works.<br />Or build what comes next.</h2></header>
+      <div class="studio-path-grid">
+        <article class="studio-path-card"><span class="studio-kicker">FOR YOUR TEAM</span><h3>Make your own operations fit better.</h3><p>Connect your workflows, information, and tools around how your people actually get work done.</p><a class="studio-text-link" href="/services/enterprise-solutions">Explore business systems <span>↗</span></a><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=82" alt="A bright shared workspace for a business team" loading="lazy" /></article>
+        <article class="studio-path-card"><span class="studio-kicker">FOR YOUR CUSTOMERS</span><h3>Build a product people choose to use.</h3><p>Shape an idea into a clear product journey, a tested prototype, and software that can keep evolving.</p><a class="studio-text-link" href="/services/software-development">Explore product development <span>↗</span></a><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=82" alt="A mobile application being used on a smartphone" loading="lazy" /></article>
+      </div>
     </section>
 
-    <section class="home-process-wrap"><div class="home-process home-section"><header class="home-section-heading"><div><p class="eyebrow">A clear way through</p><h2>Good work, made visible.</h2></div><p>Stay close to the decisions. See what is taking shape. Know what comes next.</p></header><div class="home-steps">{steps.map((step) => <article><span>{step.number}</span><h3>{step.title}</h3><p>{step.copy}</p></article>)}</div><a class="button button-light" href="/about/company">See how we work <span>↗</span></a></div></section>
+    <section class="studio-approach">
+      <div class="studio-wrap"><header class="studio-section-head"><p class="studio-kicker">OUR APPROACH</p><h2>Good decisions, made visible.</h2><p>Stay close to the problem, understand the trade-offs, and know what happens next.</p></header><div class="studio-principle-grid">{principles.map(([title, copy], i) => <article><span>0{i + 1}</span><h3>{title}</h3><p>{copy}</p></article>)}</div></div>
+    </section>
 
-    <section class="home-industries home-section"><div class="industry-callout"><p class="eyebrow">Built for the way you work</p><h2>Different industries.<br />Real-world constraints.</h2><p>We pay attention to the people, rules, and day-to-day details that shape solutions for your industry.</p><a class="text-link" href="/industries">Explore industries <span>↗</span></a></div><div class="industry-list"><a href="/industries/ecommerce"><span>01</span>Commerce & retail <b>↗</b></a><a href="/industries/education"><span>02</span>Education <b>↗</b></a><a href="/industries/healthcare"><span>03</span>Healthcare <b>↗</b></a><a href="/industries/real-estate"><span>04</span>Real estate <b>↗</b></a><a href="/industries/logistics"><span>05</span>Logistics <b>↗</b></a><a href="/industries/professional-services"><span>06</span>Professional services <b>↗</b></a><a href="/industries/media-entertainment"><span>07</span>Media & digital content <b>↗</b></a></div></section>
+    <section class="studio-lifecycle studio-wrap"><header class="studio-section-head"><p class="studio-kicker">FROM FIRST QUESTION TO NEXT RELEASE</p><h2>Work at the stage<br />you’re actually in.</h2><p>Start with an idea, a tangled workflow, or a product that needs its next shape. We’ll meet the work where it is.</p></header><div class="studio-stage-list">{stages.map(([title, copy], i) => <article><span>0{i + 1} / 04</span><div><h3>{title}</h3><p>{copy}</p></div><span aria-hidden="true">↗</span></article>)}</div><a class="studio-text-link" href="/contact">Tell us where you are <span>↗</span></a></section>
 
-    <section class="home-final-cta"><div><p class="eyebrow">Start with the problem</p><h2>Tell us where work gets stuck.</h2><p>Bring us a repetitive task, a slow customer journey, disconnected systems, or a product idea. We’ll help you find a practical next step.</p></div><a class="button button-light" href="/contact">Let’s talk about it <span>↗</span></a></section>
+    <section class="studio-industries studio-wrap"><div><p class="studio-kicker">INDUSTRY CONTEXT MATTERS</p><h2>Real-world work has real-world details.</h2><p>We learn the context behind each journey: the people, constraints, and systems that shape a useful solution.</p><a class="studio-text-link" href="/industries">Explore industries <span>↗</span></a></div><div class="studio-industry-grid"><a href="/industries/ecommerce">Commerce & retail <span>↗</span></a><a href="/industries/education">Education <span>↗</span></a><a href="/industries/healthcare">Healthcare <span>↗</span></a><a href="/industries/real-estate">Real estate <span>↗</span></a><a href="/industries/logistics">Logistics <span>↗</span></a><a href="/industries/professional-services">Professional services <span>↗</span></a></div></section>
+
+    <section class="studio-pricing"><div class="studio-wrap studio-pricing-inner"><div><p class="studio-kicker">A CLEAR START</p><h2>Know the work.<br />Then shape the scope.</h2><p>Every project starts with a conversation about the outcome, the people involved, the current tools, and the constraints. We’ll outline a practical next step before work begins.</p></div><div class="studio-pricing-note"><span>NO GUESSWORK</span><h3>First, understand the need.</h3><p>We’ll talk through what is happening today, what a useful improvement would look like, and whether we’re the right team to help.</p><a class="studio-pill studio-pill-light" href="/contact">Start a conversation <span>↗</span></a></div></div></section>
+
+    <section class="studio-faq studio-wrap"><header class="studio-section-head"><p class="studio-kicker">STRAIGHT ANSWERS</p><h2>Questions teams often bring us.</h2></header><div class="studio-faq-list">{faqs.map(([question, answer], i) => <details><summary><span>0{i + 1}</span>{question}<b>+</b></summary><p>{answer}</p></details>)}</div></section>
+
+    <section class="studio-contact" id="brief"><div class="studio-wrap"><p class="studio-kicker">START WITH THE WORK</p><h2>Tell us what you<br />want to make easier.</h2><p>A repetitive task, an uncertain product idea, or a system that no longer fits. Bring the question; we’ll help find a useful next step.</p><a class="studio-pill studio-pill-light" href="/contact">Talk with EA Soft Lab <span>↗</span></a></div></section>
   </main>
 </Layout>
