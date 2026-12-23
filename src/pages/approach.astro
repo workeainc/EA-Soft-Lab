@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const practices = [
+  ['Start from the business need','Name the task and the people affected before deciding whether AI, automation, integration, or custom software belongs in the answer.'],
+  ['Make the path visible','Keep priorities, decisions, risks, and working progress easy for the team to review.'],
+  ['Build in useful increments','Deliver the smallest complete experience that can be used and evaluated, then let evidence shape what comes next.'],
+  ['Keep people responsible','Give automated systems clear boundaries, source context, review points, and a straightforward handoff when judgment is needed.'],
+  ['Plan for ownership','Consider data, access, maintainability, deployment, and team handover from the beginning.'],
+];
+---
+
+<Layout title="Our Approach | EA Soft Lab" description="How EA Soft Lab plans and delivers AI, automation, and software with clear decisions, useful increments, and people in control.">
+  <main class="studio-collection studio-approach-page">
+    <section class="studio-page-hero"><p class="studio-kicker">APPROACH / BUILD WITH PURPOSE</p><h1>Move with focus.<br /><em>Keep the quality.</em></h1><p>Speed comes from clear decisions, working in manageable steps, and knowing what to check before the next investment.</p><div><a class="studio-pill studio-pill-light" href="/contact">Discuss your project <span>↗</span></a><a class="studio-text-link" href="#how-we-work">How we work <span>↓</span></a></div></section>
+    <section class="studio-build-modes studio-wrap"><header class="studio-section-head"><p class="studio-kicker">TWO COMMON DIRECTIONS</p><h2>Make your operations fit.<br />Or build a product for customers.</h2></header><div class="studio-mode-grid"><article><span>01 / INTERNAL SYSTEMS</span><h3>Connect the work behind your business.</h3><p>Custom tools, AI assistants, and connected workflows can give teams a better way to manage information and routine operations.</p><a class="studio-text-link" href="/services/enterprise-solutions">Explore business systems <span>↗</span></a></article><article><span>02 / CUSTOMER PRODUCTS</span><h3>Shape an experience people return to.</h3><p>Turn a product idea into a clear journey, a tested first release, and a software foundation that can grow with customer needs.</p><a class="studio-text-link" href="/services/software-development">Explore product development <span>↗</span></a></article></div></section>
+    <section class="studio-practice-section" id="how-we-work"><div class="studio-wrap"><header class="studio-section-head"><p class="studio-kicker">OUR PRACTICE</p><h2>A few principles guide the work.</h2><p>Use technology carefully, explain the trade-offs, and keep the people doing the work involved.</p></header><div class="studio-practice-list">{practices.map(([title,body],i)=><article><span>0{i+1}</span><h3>{title}</h3><p>{body}</p></article>)}</div></div></section>
+    <section class="studio-method studio-wrap"><p class="studio-kicker">THE DELIVERY LOOP</p><div class="studio-method-grid"><article><span>01</span><h3>Understand</h3><p>People, tasks, systems, data, and constraints.</p></article><article><span>02</span><h3>Plan</h3><p>First outcome, scope, risks, and review points.</p></article><article><span>03</span><h3>Build</h3><p>Working software, feedback, and useful checks.</p></article><article><span>04</span><h3>Improve</h3><p>Real use, clear ownership, and the next decision.</p></article></div></section>
+    <section class="studio-collection-cta"><div class="studio-wrap"><p class="studio-kicker">GOOD WORK STARTS WITH A GOOD QUESTION</p><h2>Let’s find the right<br />first step together.</h2><a class="studio-pill studio-pill-light" href="/contact">Talk to EA Soft Lab <span>↗</span></a></div></section>
+  </main>
+</Layout>

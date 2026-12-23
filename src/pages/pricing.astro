@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const points = [
+  ['A clear outcome','Agree on what should become easier, faster, clearer, or more useful.'],
+  ['A visible scope','Set out the first deliverable, assumptions, dependencies, and what is outside the work.'],
+  ['Review points','Decide when you will see progress, give feedback, and choose the next step.'],
+  ['A practical handover','Plan access, documentation, ownership, and support for the people who will run the result.'],
+];
+---
+
+<Layout title="Project Scope and Pricing | EA Soft Lab" description="How EA Soft Lab scopes AI, automation, and software projects with clear outcomes, deliverables, review points, and ownership.">
+  <main class="studio-collection studio-pricing-page">
+    <section class="studio-page-hero"><p class="studio-kicker">PRICING / CLEAR BEFORE WE BEGIN</p><h1>Understand the work.<br /><em>Then scope it clearly.</em></h1><p>The right estimate depends on the task, the systems involved, and the outcome you need. We start with context and make the first scope understandable before delivery begins.</p><div><a class="studio-pill studio-pill-light" href="/contact">Ask about your project <span>↗</span></a><a class="studio-text-link" href="#how-scoping-works">How scoping works <span>↓</span></a></div></section>
+    <section class="studio-scope-grid studio-wrap" id="how-scoping-works"><header class="studio-section-head"><p class="studio-kicker">WHAT WE MAKE CLEAR</p><h2>A project should be easier to understand before it starts.</h2><p>We discuss the parts that shape effort and risk, then agree on what a useful first engagement should include.</p></header><div class="studio-scope-points">{points.map(([title,body],i)=><article><span>0{i+1}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div></section>
+    <section class="studio-pricing-options"><div class="studio-wrap"><header class="studio-section-head"><p class="studio-kicker">WAYS TO START</p><h2>Choose a starting point<br />that fits the uncertainty.</h2></header><div class="studio-option-grid"><article><span>WHEN THE QUESTION IS WHAT TO BUILD</span><h3>Discovery and planning</h3><p>Map the current process, understand the users and systems, and define a practical first outcome before a larger commitment.</p><a class="studio-text-link" href="/services/ui-ux-design">Explore product discovery <span>↗</span></a></article><article><span>WHEN THE DIRECTION IS CLEARER</span><h3>Build and improve</h3><p>Deliver a focused product, workflow, or integration in reviewable stages, with clear ownership and a plan for operation.</p><a class="studio-text-link" href="/services/software-development">Explore software delivery <span>↗</span></a></article></div></div></section>
+    <section class="studio-collection-cta"><div class="studio-wrap"><p class="studio-kicker">NO MADE-UP ESTIMATES</p><h2>Tell us what you know<br />and what is still unclear.</h2><a class="studio-pill studio-pill-light" href="/contact">Get a project conversation started <span>↗</span></a></div></section>
+  </main>
+</Layout>

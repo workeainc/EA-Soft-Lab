@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const stages = [
+  { tag: 'DISCOVER', title: 'Find the problem worth solving.', body: 'Understand the users, the business context, and the points where time or value is being lost before choosing a solution.', links: [['AI and workflow assessment','/services/ai-solutions'], ['Business process mapping','/services/business-automation'], ['Search visibility review','/services/search-ai-visibility']] },
+  { tag: 'SHAPE', title: 'Turn the need into a plan.', body: 'Clarify the audience, product journey, information, constraints, and first version that will answer the biggest open question.', links: [['Product design','/services/ui-ux-design'], ['Custom software planning','/services/custom-software'], ['SaaS product development','/services/saas-development']] },
+  { tag: 'VALIDATE', title: 'Prove the flow before scaling it.', body: 'Use a prototype or focused pilot to gather useful feedback and test assumptions with the people closest to the work.', links: [['Product design and prototyping','/services/ui-ux-design'], ['AI solution pilot','/services/ai-solutions'], ['Commerce assistant concept','/products/ai-commerce-agent']] },
+  { tag: 'BUILD', title: 'Make the complete task work.', body: 'Build an end-to-end digital experience, integrate the right systems, and keep human review in the places where it matters.', links: [['Web and mobile products','/services/software-development'], ['AI agents and automation','/services/ai-solutions'], ['CRM, ERP and integration','/services/enterprise-solutions']] },
+  { tag: 'RUN', title: 'Keep it dependable after launch.', body: 'Plan deployment, monitoring, access, backups, and support as part of the product rather than as an afterthought.', links: [['Cloud and DevOps','/services/infrastructure-support'], ['Business systems','/services/enterprise-solutions'], ['Ongoing improvements','/contact']] },
+  { tag: 'LEARN', title: 'Use real feedback to choose what’s next.', body: 'Observe how people use the system, review the information it produces, and decide what deserves improvement next.', links: [['Business intelligence','/services/enterprise-solutions'], ['GEO, AEO and technical SEO','/services/search-ai-visibility'], ['Product support','/services/infrastructure-support']] },
+];
+---
+
+<Layout title="Business and Product Solutions | EA Soft Lab" description="Explore how EA Soft Lab helps businesses discover, validate, build, run, and improve AI, automation, and software solutions.">
+  <main class="studio-collection studio-solutions">
+    <section class="studio-page-hero"><p class="studio-kicker">SOLUTIONS / FROM QUESTION TO USEFUL CHANGE</p><h1>There’s a right next step<br />for <em>where you are.</em></h1><p>Start with a workflow that keeps getting stuck, an idea to test, or a product that needs a better shape. We’ll help you work through the next decision.</p><div><a class="studio-pill studio-pill-light" href="/contact">Talk through the challenge <span>↗</span></a><a class="studio-text-link" href="#solution-stages">Explore the path <span>↓</span></a></div></section>
+    <section class="studio-stage-catalogue studio-wrap" id="solution-stages"><header class="studio-section-head"><p class="studio-kicker">A PRACTICAL PRODUCT LIFECYCLE</p><h2>Move in stages.<br />Keep learning as you go.</h2><p>Not every project needs every step. Choose the work that fits the question you need to answer now.</p></header><div class="studio-solution-list">{stages.map((stage,index)=><article><div class="studio-solution-meta"><span>0{index+1} / 06</span><span>{stage.tag}</span></div><div><h3>{stage.title}</h3><p>{stage.body}</p><nav aria-label={`${stage.tag} services`}>{stage.links.map(([label,href])=><a href={href}>{label}<span>↗</span></a>)}</nav></div></article>)}</div></section>
+    <section class="studio-collection-cta"><div class="studio-wrap"><p class="studio-kicker">START WHERE THE WORK IS</p><h2>Bring us the question<br />you’re trying to answer.</h2><a class="studio-pill studio-pill-light" href="/contact">Start a conversation <span>↗</span></a></div></section>
+  </main>
+</Layout>

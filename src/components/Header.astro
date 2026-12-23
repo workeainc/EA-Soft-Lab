@@ -15,14 +15,8 @@ const navItems = [
       { href: '/services/crm-erp', label: 'CRM & ERP' },
     ],
   },
-  {
-    href: '/products', label: 'Products', children: [
-      { href: '/products/ai-commerce-agent', label: 'AI Commerce Agent (planned)' },
-      { href: '/products/ai-business-assistant', label: 'AI Business Assistant (planned)' },
-      { href: '/products/smart-workflow-automation', label: 'Smart Workflow Automation (planned)' },
-      { href: '/products/coming-soon', label: 'Product roadmap' },
-    ],
-  },
+  { href: '/solutions', label: 'Solutions' },
+  { href: '/approach', label: 'Approach' },
   {
     href: '/industries', label: 'Industries', children: [
       { href: '/industries/ecommerce', label: 'E-commerce' },
@@ -35,15 +29,8 @@ const navItems = [
     ],
   },
   { href: '/portfolio', label: 'Work' },
-  {
-    href: '/about', label: 'About', children: [
-      { href: '/about/company', label: 'Company' },
-      { href: '/about/team', label: 'Team' },
-      { href: '/about/careers', label: 'Careers' },
-      { href: '/about/culture', label: 'Culture' },
-    ],
-  },
-  { href: '/blog', label: 'Insights' },
+  { href: '/about', label: 'About' },
+  { href: '/pricing', label: 'Pricing' },
 ];
 ---
 
@@ -68,7 +55,7 @@ const navItems = [
       ))}
     </nav>
 
-    <a class="site-header-cta" href="/contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    <a class="site-header-cta" href="/contact">Start a conversation <span aria-hidden="true">↗</span></a>
     <button class="site-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation">
       <span></span><span></span>
     </button>
@@ -81,7 +68,7 @@ const navItems = [
         {item.children && <div class="site-mobile-subnav">{item.children.map((child) => <a href={child.href}>{child.label}</a>)}</div>}
       </div>
     ))}
-    <a class="site-mobile-cta" href="/contact">Start a project <span aria-hidden="true">↗</span></a>
+    <a class="site-mobile-cta" href="/contact">Start a conversation <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
 

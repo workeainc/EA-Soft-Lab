@@ -118,7 +118,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
     
 
   </head>
-  <body class="text-secondary-900 antialiased">
+  <body class="studio-site text-secondary-900 antialiased">
     <!-- Header -->
     <Header />
     
@@ -172,6 +172,21 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
         lazyElements.forEach(element => {
           observer.observe(element);
         });
+      });
+
+      // A shared reveal rhythm keeps page changes calm and consistent.
+      document.documentElement.classList.add('motion-ready');
+      const revealObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('motion-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        }
+      }, { threshold: 0.08, rootMargin: '0px 0px -35px 0px' });
+      document.querySelectorAll('main > section, main > header, .detail-challenges > article, .category-grid > a, .narrative-sections > article').forEach((element, index) => {
+        element.style.setProperty('--motion-delay', `${Math.min(index % 4, 3) * 70}ms`);
+        revealObserver.observe(element);
       });
 
       // Performance optimization: Preload critical resources
